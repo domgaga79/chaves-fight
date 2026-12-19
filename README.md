@@ -1,5 +1,8 @@
 ## 🎮 Chaves Fight
 
+[![Validação CI](https://github.com/domgaga79/chaves-fight/actions/workflows/web-check.yml/badge.svg)](https://github.com/domgaga79/chaves-fight/actions/workflows/web-check.yml)
+
+
 **Chaves Fight** is a fighting game inspired by the classic Mexican TV show *El Chavo del Ocho*, bringing its most iconic characters into humorous and nostalgic battles.
 
 Following the style of classic fighting games like *Street Fighter*, players can choose from a variety of characters, each with their own moves, abilities, and unique animations. The gameplay is simple and straightforward: fight opponents in 1v1 matches using punches, kicks, and special attacks until your opponent’s health bar is depleted.
@@ -56,3 +59,7 @@ Se estiver longe, ele se aproxima; se estiver muito perto, ele "orbita" o jogado
 
 ### 🛠️ Implementação Técnica:
 A lógica foi estruturada dentro de um setInterval ou no próprio game loop (dependendo da sua versão), garantindo que a "vontade" do Bot seja processada em milissegundos, criando um tempo de reação desafiador, mas justo para o usuário.
+
+## Validação automatizada
+
+Verifica sintaxe JavaScript dos scripts versionados e dos scripts inline em HTML, usando Node.js 22. Não executa JavaScript, não valida layout, imagens ou funcionamento em navegador e não faz deploy. [Acompanhar execução](https://github.com/domgaga79/chaves-fight/actions/workflows/web-check.yml).
