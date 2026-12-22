@@ -2,6 +2,7 @@
 
 [![Validação CI](https://github.com/domgaga79/chaves-fight/actions/workflows/web-check.yml/badge.svg)](https://github.com/domgaga79/chaves-fight/actions/workflows/web-check.yml)
 
+[Open the character selection screen](https://chaves.bacuridigital.com/)
 
 **Chaves Fight** is a fighting game inspired by the classic Mexican TV show *El Chavo del Ocho*, bringing its most iconic characters into humorous and nostalgic battles.
 
